@@ -1,0 +1,43 @@
+body{
+  background: #eee;
+  font-family: Arial, sans-serif;
+}
+.container{
+  width: 400px;
+  margin-left: auto;
+  margin-right: auto;
+  margin-top: 100px;
+  background-color: rosybrown;
+  padding: 25px;
+  font-size: 16px;
+  line-height: 1.4;
+  border-radius: 5px;
+}
+h1{
+    text-align: center;
+}
+
+ a {
+  text-decoration: none;
+  color: #9ab3de;
+}
+ a:visited{
+    color: rgb(153, 72, 146);
+}
+ a:hover{
+    color: red;
+}
+ a:focus{
+    color: yellow;
+}
+ a:active{
+    color:green;
+    outline: 2px solid black;
+}
+.sub-item{
+  list-style: square;
+  background-color: rgb(164, 136, 144);
+}
+.todo-list ul li{
+  list-style: none
+}
